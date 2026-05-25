@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Haritanın içine yerleşeceği kutuyu garantiye al */
+.leaflet-container {
+  height: 100% !important;
+  width: 100% !important;
+  z-index: 0;
+}
+/* Zoom butonlarını haritadan zorla sil */
+.leaflet-control-zoom {
+  display: none !important;
+}
+/* Leaflet logosunu ve atıf kutusunu tamamen gizle */
+.leaflet-control-attribution {
+  display: none !important;
+} 
+/* Scrollbar'ı tamamen özelleştirip gizleyelim veya karanlık yapalım */
+*::-webkit-scrollbar {
+  width: 8px; /* Dikey scroll genişliği */
+  height: 8px; /* Yatay scroll yüksekliği */
+}
+
+*::-webkit-scrollbar-track {
+  background: #030712; /* Scrollbar arkası (arka planla aynı renk) */
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #1e293b; /* Kaydırma çubuğu rengi (koyu gri/lacivert tonu) */
+  border-radius: 20px; /* Köşeleri yuvarlat */
+  border: 2px solid #030712; /* Çubuğun etrafındaki boşluk */
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #334155; /* Üstüne gelince biraz açılan renk */
+}
